@@ -22,6 +22,11 @@ const PAGES = (process.env.PAGES || '/prices/sildenafil,/providers/healthymale,/
 const failures = { list: [], push(line) { this.list.push(line); console.error(`FAIL ${line}`); }, get length() { return this.list.length; } };
 const lines = { push(line) { console.log(line); } };
 const challenged = [];
+// /go's own refusal of a network that is not a person's (a cloud runner, a VPN: isPersonNetwork in app/go/[program]/route.ts) is a page
+// with a way back to compare, by design, never a loop: it is counted apart, so a run from a cloud runner proves the state path and the
+// pop-ups without reading as failures.
+const REFUSED_NETWORK = /could not open a referral link/i;
+const refused = [];
 
 const browser = await chromium.launch({ headless: true });
 try {
@@ -36,7 +41,7 @@ try {
       if (url.origin !== origin || !url.pathname.startsWith('/go/')) return;
       const status = response.status();
       if (status === 429 || status === 403) return void challenged.push(`${url.pathname} ${status}`);
-      goAnswers.push({ url: url.pathname + url.search, status, location: response.headers()['location'] ?? null, body: status === 200 ? (await response.text().catch(() => '')).slice(0, 400) : '' });
+      goAnswers.push({ url: url.pathname + url.search, status, location: response.headers()['location'] ?? null, body: status === 200 ? (await response.text().catch(() => '')).slice(0, 4000) : '' });
     });
     await context.route('**/*', async (route) => {
       const url = new URL(route.request().url());
@@ -84,7 +89,8 @@ try {
           for (const answer of newGo) {
             const external = answer.location && new URL(answer.location, origin).origin !== origin;
             lines.push(`${country} ${path}: "${label}" -> /go ${answer.status} ${answer.location ?? answer.body.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 120)}`);
-            if (!external) failures.push(`${country} ${path}: "${label}" /go answered ${answer.status} ${answer.location ?? 'a page here'}`);
+            if (!external && REFUSED_NETWORK.test(answer.body)) refused.push(`${country} ${path}: "${label}"`);
+            else if (!external) failures.push(`${country} ${path}: "${label}" /go answered ${answer.status} ${answer.location ?? 'a page here'}`);
           }
         } else if (await dialog.isVisible().catch(() => false)) {
           // The pop-up: each suggestion must leave for a paying partner too.
@@ -101,7 +107,8 @@ try {
             for (const answer of rowGo) {
               const external = answer.location && new URL(answer.location, origin).origin !== origin;
               lines.push(`${country} ${path}:   pop-up row -> /go ${answer.status} ${answer.location ?? 'page here'}`);
-              if (!external) failures.push(`${country} ${path}: pop-up row of "${label}" /go answered ${answer.status} ${answer.location ?? 'a page here'}`);
+              if (!external && REFUSED_NETWORK.test(answer.body)) refused.push(`${country} ${path}: pop-up row of "${label}"`);
+              else if (!external) failures.push(`${country} ${path}: pop-up row of "${label}" /go answered ${answer.status} ${answer.location ?? 'a page here'}`);
             }
             if (!rowGo.length) failures.push(`${country} ${path}: pop-up row of "${label}" reached no /go`);
           }
@@ -119,9 +126,10 @@ try {
 } finally {
   await browser.close();
 }
+if (refused.length) console.log(`\n/go refused this network ${refused.length} time(s) (not a person's network: a cloud runner or a VPN), by design: a page with a way back to compare, not a loop.`);
 if (challenged.length) console.log(`\nThe host challenged ${challenged.length} press(es) first; the browser answered and pressed again.`);
 if (failures.length) {
   console.error(`\n${failures.length} FAILED:\n${failures.list.join('\n')}`);
   process.exit(1);
 }
-console.log('\nAll offer actions leave for a paying partner or open the pop-up.');
+console.log(refused.length ? '\nNo loop: every offer action reached /go or opened the pop-up of paying sellers; /go refused this network for the partner hop.' : '\nAll offer actions leave for a paying partner or open the pop-up.');
