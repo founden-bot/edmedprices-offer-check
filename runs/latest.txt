@@ -1,75 +1,66 @@
-here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_quick&offer_state=WY" -> /go 200  Could not open HealthRX’s offer Could not open HealthRX’s offer This connection could not open a referral link. If you 
-FAIL here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_quick&offer_state=WY" /go answered 200 a page here
-here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_list&offer_state=WY" -> /go 200  Could not open HealthRX’s offer Could not open HealthRX’s offer This connection could not open a referral link. If you 
-FAIL here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_list&offer_state=WY" /go answered 200 a page here
-here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_list&offer_state=WY" -> /go 200  Could not open HealthRX’s offer Could not open HealthRX’s offer This connection could not open a referral link. If you 
-FAIL here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_list&offer_state=WY" /go answered 200 a page here
+here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_quick&offer_state=CA" -> /go 200  Could not open HealthRX’s offer Could not open HealthRX’s offer This connection could not open a referral link. If you 
+FAIL here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_quick&offer_state=CA" /go answered 200 a page here
+here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_list&offer_state=CA" -> /go 200  Could not open HealthRX’s offer Could not open HealthRX’s offer This connection could not open a referral link. If you 
+FAIL here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_list&offer_state=CA" /go answered 200 a page here
 here /prices/sildenafil: "View" -> pop-up with 3 paying links
 here /prices/sildenafil:   pop-up row -> /go 200 page here
 FAIL here /prices/sildenafil: pop-up row of "View" /go answered 200 a page here
 here /prices/sildenafil: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=prices_quick&offer_s" -> /go 200  Could not open Strut Health’s offer Could not open Strut Health’s offer This connection could not open a referral link.
 FAIL here /prices/sildenafil: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=prices_quick&offer_s" /go answered 200 a page here
-here /prices/sildenafil: "View" -> pop-up with 3 paying links
-here /prices/sildenafil:   pop-up row -> /go 200 page here
-FAIL here /prices/sildenafil: pop-up row of "View" /go answered 200 a page here
 here /prices/tadalafil: "View" -> pop-up with 3 paying links
 here /prices/tadalafil:   pop-up row -> /go 200 page here
 FAIL here /prices/tadalafil: pop-up row of "View" /go answered 200 a page here
 here /prices/tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_stat" -> /go 200  Could not open Wellorithm’s offer Could not open Wellorithm’s offer This connection could not open a referral link. If 
 FAIL here /prices/tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_stat" /go answered 200 a page here
-here /prices/tadalafil: "View" -> pop-up with 3 paying links
-here /prices/tadalafil:   pop-up row -> /go 200 page here
-FAIL here /prices/tadalafil: pop-up row of "View" /go answered 200 a page here
-here /providers/healthymale: "/go/healthymale-cj?d=combination&s=seller_quick&offer_state=WY" -> /go 200  Could not open HealthyMale’s offer Could not open HealthyMale’s offer This connection could not open a referral link. I
-FAIL here /providers/healthymale: "/go/healthymale-cj?d=combination&s=seller_quick&offer_state=WY" /go answered 200 a page here
-here /providers/healthymale: "/go/healthymale-cj?d=combination&s=seller_list&offer_state=WY" -> /go 200  Could not open HealthyMale’s offer Could not open HealthyMale’s offer This connection could not open a referral link. I
-FAIL here /providers/healthymale: "/go/healthymale-cj?d=combination&s=seller_list&offer_state=WY" /go answered 200 a page here
-here /providers/healthymale: "/go/healthymale-cj?d=combination&s=seller_list&offer_state=WY" -> /go 200  Could not open HealthyMale’s offer Could not open HealthyMale’s offer This connection could not open a referral link. I
-FAIL here /providers/healthymale: "/go/healthymale-cj?d=combination&s=seller_list&offer_state=WY" /go answered 200 a page here
-here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_quick&offer_state=WY" -> /go 200  Could not open Helimeds’s offer Could not open Helimeds’s offer This connection could not open a referral link. If you 
-FAIL here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_quick&offer_state=WY" /go answered 200 a page here
-here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_list&offer_state=WY" -> /go 200  Could not open Helimeds’s offer Could not open Helimeds’s offer This connection could not open a referral link. If you 
-FAIL here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_list&offer_state=WY" /go answered 200 a page here
-here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_list&offer_state=WY" -> /go 200  Could not open Helimeds’s offer Could not open Helimeds’s offer This connection could not open a referral link. If you 
-FAIL here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_list&offer_state=WY" /go answered 200 a page here
-here /providers/sesame: "/go/sesame-care-ed-katalys?s=seller_visit&offer_state=WY" -> /go 200  Could not open Sesame’s offer Could not open Sesame’s offer This connection could not open a referral link. If you use 
-FAIL here /providers/sesame: "/go/sesame-care-ed-katalys?s=seller_visit&offer_state=WY" /go answered 200 a page here
+here /providers/healthymale: "/go/healthymale-cj?d=combination&s=seller_quick&offer_state=CA" -> /go 200  Could not open HealthyMale’s offer Could not open HealthyMale’s offer This connection could not open a referral link. I
+FAIL here /providers/healthymale: "/go/healthymale-cj?d=combination&s=seller_quick&offer_state=CA" /go answered 200 a page here
+here /providers/healthymale: "/go/healthymale-cj?d=combination&s=seller_list&offer_state=CA" -> /go 200  Could not open HealthyMale’s offer Could not open HealthyMale’s offer This connection could not open a referral link. I
+FAIL here /providers/healthymale: "/go/healthymale-cj?d=combination&s=seller_list&offer_state=CA" /go answered 200 a page here
+here /providers/helimeds: "See other options" -> pop-up with 3 paying links
+here /providers/helimeds:   pop-up row -> /go 200 page here
+FAIL here /providers/helimeds: pop-up row of "See other options" /go answered 200 a page here
+here /providers/helimeds: "See other options" -> pop-up with 3 paying links
+here /providers/helimeds:   pop-up row -> /go 200 page here
+FAIL here /providers/helimeds: pop-up row of "See other options" /go answered 200 a page here
+here /providers/sesame: "/go/sesame-care-ed-katalys?s=seller_visit&offer_state=CA" -> /go 200  Could not open Sesame’s offer Could not open Sesame’s offer This connection could not open a referral link. If you use 
+FAIL here /providers/sesame: "/go/sesame-care-ed-katalys?s=seller_visit&offer_state=CA" /go answered 200 a page here
 here /providers/sesame: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_s" -> /go 200  Could not open Strut Health’s offer Could not open Strut Health’s offer This connection could not open a referral link.
 FAIL here /providers/sesame: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_s" /go answered 200 a page here
-here /: "/go/mydrhank-katalys?d=tadalafil-tablet&s=offer_browser&offer_state=WY" -> /go 200  Could not open Hank (MyDrHank)’s offer Could not open Hank (MyDrHank)’s offer This connection could not open a referral
-FAIL here /: "/go/mydrhank-katalys?d=tadalafil-tablet&s=offer_browser&offer_state=WY" /go answered 200 a page here
-here /: "View offer" -> pop-up with 3 paying links
-here /:   pop-up row -> /go 200 page here
-FAIL here /: pop-up row of "View offer" /go answered 200 a page here
+here /: "/go/mydrhank-katalys?d=tadalafil-tablet&s=offer_browser&offer_state=CA" -> /go 200  Could not open Hank (MyDrHank)’s offer Could not open Hank (MyDrHank)’s offer This connection could not open a referral
+FAIL here /: "/go/mydrhank-katalys?d=tadalafil-tablet&s=offer_browser&offer_state=CA" /go answered 200 a page here
 here /providers/cost-plus-drugs: "View" -> pop-up with 3 paying links
 here /providers/cost-plus-drugs:   pop-up row -> /go 200 page here
 FAIL here /providers/cost-plus-drugs: pop-up row of "View" /go answered 200 a page here
 here /providers/cost-plus-drugs: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_s" -> /go 200  Could not open Strut Health’s offer Could not open Strut Health’s offer This connection could not open a referral link.
 FAIL here /providers/cost-plus-drugs: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_s" /go answered 200 a page here
-here /providers/cost-plus-drugs: "View" -> pop-up with 3 paying links
-here /providers/cost-plus-drugs:   pop-up row -> /go 200 page here
-FAIL here /providers/cost-plus-drugs: pop-up row of "View" /go answered 200 a page here
+here /providers/hims: "View" -> pop-up with 3 paying links
+here /providers/hims:   pop-up row -> /go 200 page here
+FAIL here /providers/hims: pop-up row of "View" /go answered 200 a page here
+here /providers/hims: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_s" -> /go 200  Could not open Strut Health’s offer Could not open Strut Health’s offer This connection could not open a referral link.
+FAIL here /providers/hims: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_s" /go answered 200 a page here
+here /providers/pill-pals: "View" -> pop-up with 3 paying links
+here /providers/pill-pals:   pop-up row -> /go 200 page here
+FAIL here /providers/pill-pals: pop-up row of "View" /go answered 200 a page here
+here /providers/pill-pals: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_s" -> /go 200  Could not open Strut Health’s offer Could not open Strut Health’s offer This connection could not open a referral link.
+FAIL here /providers/pill-pals: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_s" /go answered 200 a page here
 
-22 FAILED:
-here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_quick&offer_state=WY" /go answered 200 a page here
-here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_list&offer_state=WY" /go answered 200 a page here
-here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_list&offer_state=WY" /go answered 200 a page here
+19 FAILED:
+here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_quick&offer_state=CA" /go answered 200 a page here
+here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_list&offer_state=CA" /go answered 200 a page here
 here /prices/sildenafil: pop-up row of "View" /go answered 200 a page here
 here /prices/sildenafil: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=prices_quick&offer_s" /go answered 200 a page here
-here /prices/sildenafil: pop-up row of "View" /go answered 200 a page here
 here /prices/tadalafil: pop-up row of "View" /go answered 200 a page here
 here /prices/tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_stat" /go answered 200 a page here
-here /prices/tadalafil: pop-up row of "View" /go answered 200 a page here
-here /providers/healthymale: "/go/healthymale-cj?d=combination&s=seller_quick&offer_state=WY" /go answered 200 a page here
-here /providers/healthymale: "/go/healthymale-cj?d=combination&s=seller_list&offer_state=WY" /go answered 200 a page here
-here /providers/healthymale: "/go/healthymale-cj?d=combination&s=seller_list&offer_state=WY" /go answered 200 a page here
-here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_quick&offer_state=WY" /go answered 200 a page here
-here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_list&offer_state=WY" /go answered 200 a page here
-here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_list&offer_state=WY" /go answered 200 a page here
-here /providers/sesame: "/go/sesame-care-ed-katalys?s=seller_visit&offer_state=WY" /go answered 200 a page here
+here /providers/healthymale: "/go/healthymale-cj?d=combination&s=seller_quick&offer_state=CA" /go answered 200 a page here
+here /providers/healthymale: "/go/healthymale-cj?d=combination&s=seller_list&offer_state=CA" /go answered 200 a page here
+here /providers/helimeds: pop-up row of "See other options" /go answered 200 a page here
+here /providers/helimeds: pop-up row of "See other options" /go answered 200 a page here
+here /providers/sesame: "/go/sesame-care-ed-katalys?s=seller_visit&offer_state=CA" /go answered 200 a page here
 here /providers/sesame: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_s" /go answered 200 a page here
-here /: "/go/mydrhank-katalys?d=tadalafil-tablet&s=offer_browser&offer_state=WY" /go answered 200 a page here
-here /: pop-up row of "View offer" /go answered 200 a page here
+here /: "/go/mydrhank-katalys?d=tadalafil-tablet&s=offer_browser&offer_state=CA" /go answered 200 a page here
 here /providers/cost-plus-drugs: pop-up row of "View" /go answered 200 a page here
 here /providers/cost-plus-drugs: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_s" /go answered 200 a page here
-here /providers/cost-plus-drugs: pop-up row of "View" /go answered 200 a page here
+here /providers/hims: pop-up row of "View" /go answered 200 a page here
+here /providers/hims: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_s" /go answered 200 a page here
+here /providers/pill-pals: pop-up row of "View" /go answered 200 a page here
+here /providers/pill-pals: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_s" /go answered 200 a page here
