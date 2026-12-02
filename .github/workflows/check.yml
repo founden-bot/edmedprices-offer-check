@@ -1,0 +1,47 @@
+name: offer-check
+on:
+  workflow_dispatch:
+    inputs:
+      pages:
+        description: Pages of edmedprices.com to press
+        default: /providers/healthrx,/prices/sildenafil,/prices/tadalafil,/providers/healthymale,/providers/helimeds,/providers/sesame,/,/providers/cost-plus-drugs
+      per_page:
+        description: Offer actions to press per page
+        default: "4"
+permissions:
+  contents: write
+concurrency:
+  group: offer-check
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Install a browser
+        run: npm i --no-save playwright@1.65.2 && npx playwright install --with-deps chromium
+      - name: Where this runner reads from
+        run: curl -s https://ipinfo.io/json | tee where.json
+      - name: Press every offer button
+        env:
+          FOUNDEN_PREVIEW_URL: https://edmedprices.com
+          COUNTRIES: here
+          PER_PAGE: ${{ inputs.per_page }}
+          PAGES: ${{ inputs.pages }}
+          PLAYWRIGHT_MODULE_PATH: ${{ github.workspace }}/node_modules/playwright
+        run: |
+          node verify-offer-clicks.mjs > results.txt 2>&1; echo "exit $?" >> results.txt
+          cat results.txt
+      - name: Keep the result in the repository
+        if: always()
+        run: |
+          git config user.name "founden-bot"
+          git config user.email "founden-bot@users.noreply.github.com"
+          mkdir -p runs
+          cp results.txt runs/latest.txt 2>/dev/null || echo "no results" > runs/latest.txt
+          cp where.json runs/where.json 2>/dev/null || true
+          git add runs
+          git commit -m "Offer check ${GITHUB_RUN_ID}" && git push
