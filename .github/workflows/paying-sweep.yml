@@ -1,0 +1,34 @@
+name: paying-sweep
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: paying-sweep
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Install a browser
+        run: npm i --no-save playwright@1.65.2 && npx playwright install --with-deps chromium
+      - name: Read every buyer page (partner links and the site's click counter are blocked)
+        env:
+          PLAYWRIGHT_MODULE_PATH: ${{ github.workspace }}/node_modules/playwright
+        run: |
+          rm -f sweep.jsonl
+          node paying-sweep.mjs paths.txt sweep.jsonl || echo "sweep exited $?"
+          wc -l sweep.jsonl || true
+      - name: Keep the result in the repository
+        if: always()
+        run: |
+          git config user.name "founden-bot"
+          git config user.email "founden-bot@users.noreply.github.com"
+          mkdir -p runs
+          cp sweep.jsonl runs/sweep.jsonl 2>/dev/null || echo "" > runs/sweep.jsonl
+          git add runs
+          git commit -m "Paying-offer sweep ${GITHUB_RUN_ID}" && git push
