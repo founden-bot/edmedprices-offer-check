@@ -1,11 +1,11 @@
 {
-  "ip": "51.8.190.49",
-  "city": "Boydton",
-  "region": "Virginia",
+  "ip": "130.131.93.18",
+  "city": "Chicago",
+  "region": "Illinois",
   "country": "US",
-  "loc": "36.6676,-78.3875",
+  "loc": "41.8500,-87.6500",
   "org": "AS8075 Microsoft Corporation",
-  "postal": "23917",
-  "timezone": "America/New_York",
+  "postal": "60608",
+  "timezone": "America/Chicago",
   "readme": "https://ipinfo.io/missingauth"
 }

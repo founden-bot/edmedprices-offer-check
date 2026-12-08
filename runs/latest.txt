@@ -1,29 +1,28 @@
-here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_quick&offer_state=VA" -> /go 200  Could not open HealthRX’s offer Could not open HealthRX’s offer This connection could not open a referral link. If you 
-here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_list&offer_state=VA" -> /go 200  Could not open HealthRX’s offer Could not open HealthRX’s offer This connection could not open a referral link. If you 
+here /ed-price-comparison-sites: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=compare_quick&offer_" -> /go 200  We couldn’t open the offer from Strut Health | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; backgrou
+FAIL here /ed-price-comparison-sites: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=compare_quick&offer_" /go answered 200 a page here
+here /providers/vital-step: "/go/vitalstep-ed-everflow?d=combination&s=seller_quick&offer_state=IL" -> /go 200  We couldn’t open the offer from Vital Step | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background
+FAIL here /providers/vital-step: "/go/vitalstep-ed-everflow?d=combination&s=seller_quick&offer_state=IL" /go answered 200 a page here
+here /providers/braverx: "/go/braverx-ed-katalys?d=combination&s=seller_quick&offer_state=IL" -> /go 200  We couldn’t open the offer from BraveRX | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: h
+FAIL here /providers/braverx: "/go/braverx-ed-katalys?d=combination&s=seller_quick&offer_state=IL" /go answered 200 a page here
+here /providers/oak-health: "/go/oakmax-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_state=I" -> /go 200  We couldn’t open the offer from Oak | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(v
+FAIL here /providers/oak-health: "/go/oakmax-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_state=I" /go answered 200 a page here
+here /providers/dudemeds: "/go/dudemeds-katalys?d=sildenafil&s=seller_quick&offer_state=IL" -> /go 200  We couldn’t open the offer from DudeMeds | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: 
+FAIL here /providers/dudemeds: "/go/dudemeds-katalys?d=sildenafil&s=seller_quick&offer_state=IL" /go answered 200 a page here
 here /prices/sildenafil: "View" -> pop-up with 3 paying links
 here /prices/sildenafil:   pop-up row -> /go 200 page here
-here /prices/sildenafil: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=prices_quick&offer_s" -> /go 200  Could not open Strut Health’s offer Could not open Strut Health’s offer This connection could not open a referral link.
-here /prices/tadalafil: "View" -> pop-up with 3 paying links
-here /prices/tadalafil:   pop-up row -> /go 200 page here
-here /prices/tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_stat" -> /go 200  Could not open Wellorithm’s offer Could not open Wellorithm’s offer This connection could not open a referral link. If 
-here /providers/healthymale: "/go/healthymale-cj?d=combination&s=seller_quick&offer_state=VA" -> /go 200  Could not open HealthyMale’s offer Could not open HealthyMale’s offer This connection could not open a referral link. I
-here /providers/healthymale: "/go/healthymale-cj?d=combination&s=seller_list&offer_state=VA" -> /go 200  Could not open HealthyMale’s offer Could not open HealthyMale’s offer This connection could not open a referral link. I
-here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_quick&offer_state=VA" -> /go 200  Could not open Helimeds’s offer Could not open Helimeds’s offer This connection could not open a referral link. If you 
-here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_list&offer_state=VA" -> /go 200  Could not open Helimeds’s offer Could not open Helimeds’s offer This connection could not open a referral link. If you 
-here /providers/sesame: "/go/sesame-care-ed-katalys?s=seller_visit&offer_state=VA" -> /go 200  Could not open Sesame’s offer Could not open Sesame’s offer This connection could not open a referral link. If you use 
-here /providers/sesame: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_s" -> /go 200  Could not open Strut Health’s offer Could not open Strut Health’s offer This connection could not open a referral link.
-here /: "/go/mydrhank-katalys?d=tadalafil-tablet&s=offer_browser&offer_state=VA" -> /go 200  Could not open Hank (MyDrHank)’s offer Could not open Hank (MyDrHank)’s offer This connection could not open a referral
-here /providers/cost-plus-drugs: "View" -> pop-up with 3 paying links
-here /providers/cost-plus-drugs:   pop-up row -> /go 200 page here
-here /providers/cost-plus-drugs: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_s" -> /go 200  Could not open Strut Health’s offer Could not open Strut Health’s offer This connection could not open a referral link.
-here /providers/hims: "View" -> pop-up with 3 paying links
-here /providers/hims:   pop-up row -> /go 200 page here
-here /providers/hims: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_s" -> /go 200  Could not open Strut Health’s offer Could not open Strut Health’s offer This connection could not open a referral link.
-here /providers/pill-pals: "View" -> pop-up with 3 paying links
-here /providers/pill-pals:   pop-up row -> /go 200 page here
-here /providers/pill-pals: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_s" -> /go 200  Could not open Strut Health’s offer Could not open Strut Health’s offer This connection could not open a referral link.
+FAIL here /prices/sildenafil: pop-up row of "View" /go answered 200 a page here
+here /prices/hsa-fsa: "/go/maximus-ed-katalys?d=combination&s=hsa_quick&offer_state=IL" -> /go 200  We couldn’t open the offer from Maximus | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: h
+FAIL here /prices/hsa-fsa: "/go/maximus-ed-katalys?d=combination&s=hsa_quick&offer_state=IL" /go answered 200 a page here
+here /providers/bluechew/promo-code: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=promo_quick&offer_st" -> pop-up with 3 paying links
+here /providers/bluechew/promo-code:   pop-up row -> /go 200 page here
+FAIL here /providers/bluechew/promo-code: pop-up row of "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=promo_quick&offer_st" /go answered 200 a page here
 
-/go refused this network 19 time(s) (not a person's network: a cloud runner or a VPN), by design: a page with a way back to compare, not a loop.
-
-No loop: every offer action reached /go or opened the pop-up of paying sellers; /go refused this network for the partner hop.
-exit 0
+8 FAILED:
+here /ed-price-comparison-sites: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=compare_quick&offer_" /go answered 200 a page here
+here /providers/vital-step: "/go/vitalstep-ed-everflow?d=combination&s=seller_quick&offer_state=IL" /go answered 200 a page here
+here /providers/braverx: "/go/braverx-ed-katalys?d=combination&s=seller_quick&offer_state=IL" /go answered 200 a page here
+here /providers/oak-health: "/go/oakmax-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_state=I" /go answered 200 a page here
+here /providers/dudemeds: "/go/dudemeds-katalys?d=sildenafil&s=seller_quick&offer_state=IL" /go answered 200 a page here
+here /prices/sildenafil: pop-up row of "View" /go answered 200 a page here
+here /prices/hsa-fsa: "/go/maximus-ed-katalys?d=combination&s=hsa_quick&offer_state=IL" /go answered 200 a page here
+here /providers/bluechew/promo-code: pop-up row of "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=promo_quick&offer_st" /go answered 200 a page here
