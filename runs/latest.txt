@@ -1,28 +1,71 @@
-here /ed-price-comparison-sites: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=compare_quick&offer_" -> /go 200  We couldn’t open the offer from Strut Health | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; backgrou
-FAIL here /ed-price-comparison-sites: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=compare_quick&offer_" /go answered 200 a page here
-here /providers/vital-step: "/go/vitalstep-ed-everflow?d=combination&s=seller_quick&offer_state=IL" -> /go 200  We couldn’t open the offer from Vital Step | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background
-FAIL here /providers/vital-step: "/go/vitalstep-ed-everflow?d=combination&s=seller_quick&offer_state=IL" /go answered 200 a page here
-here /providers/braverx: "/go/braverx-ed-katalys?d=combination&s=seller_quick&offer_state=IL" -> /go 200  We couldn’t open the offer from BraveRX | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: h
-FAIL here /providers/braverx: "/go/braverx-ed-katalys?d=combination&s=seller_quick&offer_state=IL" /go answered 200 a page here
-here /providers/oak-health: "/go/oakmax-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_state=I" -> /go 200  We couldn’t open the offer from Oak | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(v
-FAIL here /providers/oak-health: "/go/oakmax-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_state=I" /go answered 200 a page here
-here /providers/dudemeds: "/go/dudemeds-katalys?d=sildenafil&s=seller_quick&offer_state=IL" -> /go 200  We couldn’t open the offer from DudeMeds | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: 
-FAIL here /providers/dudemeds: "/go/dudemeds-katalys?d=sildenafil&s=seller_quick&offer_state=IL" /go answered 200 a page here
-here /prices/sildenafil: "View" -> pop-up with 3 paying links
-here /prices/sildenafil:   pop-up row -> /go 200 page here
-FAIL here /prices/sildenafil: pop-up row of "View" /go answered 200 a page here
-here /prices/hsa-fsa: "/go/maximus-ed-katalys?d=combination&s=hsa_quick&offer_state=IL" -> /go 200  We couldn’t open the offer from Maximus | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: h
-FAIL here /prices/hsa-fsa: "/go/maximus-ed-katalys?d=combination&s=hsa_quick&offer_state=IL" /go answered 200 a page here
-here /providers/bluechew/promo-code: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=promo_quick&offer_st" -> pop-up with 3 paying links
-here /providers/bluechew/promo-code:   pop-up row -> /go 200 page here
-FAIL here /providers/bluechew/promo-code: pop-up row of "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=promo_quick&offer_st" /go answered 200 a page here
+here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=" -> /go 200  We couldn’t open the offer from HealthRX | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: 
+FAIL here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=" /go answered 200 a page here
+here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=" -> /go 200  We couldn’t open the offer from HealthRX | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: 
+FAIL here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=" /go answered 200 a page here
+here /providers/healthrx: "/go/healthrx-awin?d=tadalafil-tablet&s=seller_quick&offer_state=VA&q=1" -> /go 200  We couldn’t open the offer from HealthRX | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: 
+FAIL here /providers/healthrx: "/go/healthrx-awin?d=tadalafil-tablet&s=seller_quick&offer_state=VA&q=1" /go answered 200 a page here
+here /prices/sildenafil: "/go/ro-everflow?d=sildenafil-tablet&s=medicine_sticky_bar&offer_state=" -> /go 200  We couldn’t open the offer from Ro | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(va
+FAIL here /prices/sildenafil: "/go/ro-everflow?d=sildenafil-tablet&s=medicine_sticky_bar&offer_state=" /go answered 200 a page here
+here /prices/sildenafil: "/go/ro-everflow?d=sildenafil-tablet&s=prices_quick&offer_state=VA&q=mb" -> /go 200  We couldn’t open the offer from Ro | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(va
+FAIL here /prices/sildenafil: "/go/ro-everflow?d=sildenafil-tablet&s=prices_quick&offer_state=VA&q=mb" /go answered 200 a page here
+here /prices/sildenafil: "/go/hims-ed-katalys?d=sildenafil-tablet&s=prices_quick&offer_state=VA&" -> /go 200  We couldn’t open the offer from Hims | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(
+FAIL here /prices/sildenafil: "/go/hims-ed-katalys?d=sildenafil-tablet&s=prices_quick&offer_state=VA&" /go answered 200 a page here
+here /prices/tadalafil: "/go/hims-ed-katalys?d=tadalafil-tablet&s=medicine_sticky_bar&offer_sta" -> /go 200  We couldn’t open the offer from Hims | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(
+FAIL here /prices/tadalafil: "/go/hims-ed-katalys?d=tadalafil-tablet&s=medicine_sticky_bar&offer_sta" /go answered 200 a page here
+here /prices/tadalafil: "/go/hims-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_state=VA&q" -> /go 200  We couldn’t open the offer from Hims | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(
+FAIL here /prices/tadalafil: "/go/hims-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_state=VA&q" /go answered 200 a page here
+here /prices/tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_stat" -> /go 200  We couldn’t open the offer from Wellorithm | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background
+FAIL here /prices/tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_stat" /go answered 200 a page here
+here /providers/healthymale: "/go/healthymale-cj?d=ed4-chew&s=seller_sticky_bar&offer_state=VA&q=bej" -> /go 200  We couldn’t open the offer from HealthyMale | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; backgroun
+FAIL here /providers/healthymale: "/go/healthymale-cj?d=ed4-chew&s=seller_sticky_bar&offer_state=VA&q=bej" /go answered 200 a page here
+here /providers/healthymale: "/go/healthymale-cj?d=ed4-chew&s=seller_quick&offer_state=VA&q=bejio3" -> /go 200  We couldn’t open the offer from HealthyMale | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; backgroun
+FAIL here /providers/healthymale: "/go/healthymale-cj?d=ed4-chew&s=seller_quick&offer_state=VA&q=bejio3" /go answered 200 a page here
+here /providers/healthymale: "/go/healthymale-cj?d=sildenafil&s=seller_quick&offer_state=VA&q=pb9u6e" -> /go 200  We couldn’t open the offer from HealthyMale | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; backgroun
+FAIL here /providers/healthymale: "/go/healthymale-cj?d=sildenafil&s=seller_quick&offer_state=VA&q=pb9u6e" /go answered 200 a page here
+here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=" -> /go 200  We couldn’t open the offer from Helimeds | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: 
+FAIL here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=" /go answered 200 a page here
+here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=" -> /go 200  We couldn’t open the offer from Helimeds | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: 
+FAIL here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=" /go answered 200 a page here
+here /providers/helimeds: "/go/helimeds-awin?d=tadalafil-tablet&s=seller_quick&offer_state=VA&q=1" -> /go 200  We couldn’t open the offer from Helimeds | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: 
+FAIL here /providers/helimeds: "/go/helimeds-awin?d=tadalafil-tablet&s=seller_quick&offer_state=VA&q=1" /go answered 200 a page here
+here /providers/sesame: "/go/ro-everflow?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=VA" -> /go 200  We couldn’t open the offer from Ro | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(va
+FAIL here /providers/sesame: "/go/ro-everflow?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=VA" /go answered 200 a page here
+here /providers/sesame: "/go/sesame-care-impact?s=seller_visit&offer_state=VA" -> /go 200  We couldn’t open the offer from Sesame | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hs
+FAIL here /providers/sesame: "/go/sesame-care-impact?s=seller_visit&offer_state=VA" /go answered 200 a page here
+here /providers/sesame: "/go/ro-everflow?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=mb" -> /go 200  We couldn’t open the offer from Ro | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(va
+FAIL here /providers/sesame: "/go/ro-everflow?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=mb" /go answered 200 a page here
+here /: "/go/ro-everflow?d=sildenafil-tablet&s=offer_browser&offer_state=VA&q=m" -> /go 200  We couldn’t open the offer from Ro | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(va
+FAIL here /: "/go/ro-everflow?d=sildenafil-tablet&s=offer_browser&offer_state=VA&q=m" /go answered 200 a page here
+here /: "/go/mydrhank-katalys?d=tadalafil-tablet&s=offer_browser&offer_state=VA" -> /go 200  We couldn’t open the offer from Hank (MyDrHank) | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; backg
+FAIL here /: "/go/mydrhank-katalys?d=tadalafil-tablet&s=offer_browser&offer_state=VA" /go answered 200 a page here
+here /providers/cost-plus-drugs: "/go/ro-everflow?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=VA" -> /go 200  We couldn’t open the offer from Ro | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(va
+FAIL here /providers/cost-plus-drugs: "/go/ro-everflow?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=VA" /go answered 200 a page here
+here /providers/cost-plus-drugs: "/go/ro-everflow?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=mb" -> /go 200  We couldn’t open the offer from Ro | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(va
+FAIL here /providers/cost-plus-drugs: "/go/ro-everflow?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=mb" /go answered 200 a page here
+here /providers/cost-plus-drugs: "/go/reboost-awin?d=sildenafil-pills&s=seller_quick&offer_state=VA&q=1n" -> /go 200  We couldn’t open the offer from Reboost | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: h
+FAIL here /providers/cost-plus-drugs: "/go/reboost-awin?d=sildenafil-pills&s=seller_quick&offer_state=VA&q=1n" /go answered 200 a page here
 
-8 FAILED:
-here /ed-price-comparison-sites: "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=compare_quick&offer_" /go answered 200 a page here
-here /providers/vital-step: "/go/vitalstep-ed-everflow?d=combination&s=seller_quick&offer_state=IL" /go answered 200 a page here
-here /providers/braverx: "/go/braverx-ed-katalys?d=combination&s=seller_quick&offer_state=IL" /go answered 200 a page here
-here /providers/oak-health: "/go/oakmax-ed-katalys?d=sildenafil-tablet&s=seller_quick&offer_state=I" /go answered 200 a page here
-here /providers/dudemeds: "/go/dudemeds-katalys?d=sildenafil&s=seller_quick&offer_state=IL" /go answered 200 a page here
-here /prices/sildenafil: pop-up row of "View" /go answered 200 a page here
-here /prices/hsa-fsa: "/go/maximus-ed-katalys?d=combination&s=hsa_quick&offer_state=IL" /go answered 200 a page here
-here /providers/bluechew/promo-code: pop-up row of "/go/strut-health-ed-katalys?d=sildenafil-tablet&s=promo_quick&offer_st" /go answered 200 a page here
+23 FAILED:
+here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=" /go answered 200 a page here
+here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=" /go answered 200 a page here
+here /providers/healthrx: "/go/healthrx-awin?d=tadalafil-tablet&s=seller_quick&offer_state=VA&q=1" /go answered 200 a page here
+here /prices/sildenafil: "/go/ro-everflow?d=sildenafil-tablet&s=medicine_sticky_bar&offer_state=" /go answered 200 a page here
+here /prices/sildenafil: "/go/ro-everflow?d=sildenafil-tablet&s=prices_quick&offer_state=VA&q=mb" /go answered 200 a page here
+here /prices/sildenafil: "/go/hims-ed-katalys?d=sildenafil-tablet&s=prices_quick&offer_state=VA&" /go answered 200 a page here
+here /prices/tadalafil: "/go/hims-ed-katalys?d=tadalafil-tablet&s=medicine_sticky_bar&offer_sta" /go answered 200 a page here
+here /prices/tadalafil: "/go/hims-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_state=VA&q" /go answered 200 a page here
+here /prices/tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_stat" /go answered 200 a page here
+here /providers/healthymale: "/go/healthymale-cj?d=ed4-chew&s=seller_sticky_bar&offer_state=VA&q=bej" /go answered 200 a page here
+here /providers/healthymale: "/go/healthymale-cj?d=ed4-chew&s=seller_quick&offer_state=VA&q=bejio3" /go answered 200 a page here
+here /providers/healthymale: "/go/healthymale-cj?d=sildenafil&s=seller_quick&offer_state=VA&q=pb9u6e" /go answered 200 a page here
+here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=" /go answered 200 a page here
+here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=" /go answered 200 a page here
+here /providers/helimeds: "/go/helimeds-awin?d=tadalafil-tablet&s=seller_quick&offer_state=VA&q=1" /go answered 200 a page here
+here /providers/sesame: "/go/ro-everflow?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=VA" /go answered 200 a page here
+here /providers/sesame: "/go/sesame-care-impact?s=seller_visit&offer_state=VA" /go answered 200 a page here
+here /providers/sesame: "/go/ro-everflow?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=mb" /go answered 200 a page here
+here /: "/go/ro-everflow?d=sildenafil-tablet&s=offer_browser&offer_state=VA&q=m" /go answered 200 a page here
+here /: "/go/mydrhank-katalys?d=tadalafil-tablet&s=offer_browser&offer_state=VA" /go answered 200 a page here
+here /providers/cost-plus-drugs: "/go/ro-everflow?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=VA" /go answered 200 a page here
+here /providers/cost-plus-drugs: "/go/ro-everflow?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=mb" /go answered 200 a page here
+here /providers/cost-plus-drugs: "/go/reboost-awin?d=sildenafil-pills&s=seller_quick&offer_state=VA&q=1n" /go answered 200 a page here
