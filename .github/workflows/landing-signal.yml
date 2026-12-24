@@ -1,0 +1,36 @@
+name: landing-signal
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: Pages to open, comma separated
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: offer-check
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Install a browser
+        run: npm i --no-save playwright@1.65.2 && npx playwright install --with-deps chromium
+      - name: Open the pages
+        env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          curl -s https://ipinfo.io/json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const j=JSON.parse(s);console.log(JSON.stringify({country:j.country,region:j.region,org:j.org}))})' > results.txt
+          node landing-signal.mjs >> results.txt 2>&1; echo "exit $?" >> results.txt
+          cat results.txt
+      - name: Keep the result in the repository
+        if: always()
+        run: |
+          git config user.name "founden-bot"
+          git config user.email "founden-bot@users.noreply.github.com"
+          mkdir -p runs && cp results.txt runs/landing-signal.txt
+          git add runs && git commit -m "Landing read ${GITHUB_RUN_ID}" && git push
