@@ -17,6 +17,9 @@ async function read(url, accept) {
   await p.waitForTimeout(8000);
   o.banner = await p.getByRole("button", { name: /accept|allow all|agree/i }).allTextContents().catch(() => []);
   if (accept && o.banner.length) { stage = "accepted"; await p.getByRole("button", { name: /accept|allow all|agree/i }).first().click({ timeout: 5000 }).catch((e) => { o.acceptError = String(e).slice(0, 80); }); await p.waitForTimeout(5000); }
+  o.title = (await p.title().catch(() => "")).slice(0, 70);
+  o.words = await p.evaluate(() => (document.body?.innerText ?? "").split(/\s+/).length).catch(() => 0);
+  o.scripts = await p.evaluate(() => [...new Set(performance.getEntriesByType("resource").filter((r) => r.initiatorType === "script").map((r) => new URL(r.name).hostname))].slice(0, 20)).catch(() => []);
   o.kept = [...(await c.cookies()).filter((k) => k.value.includes(ID)).map((k) => "cookie " + k.name), ...(await p.evaluate((id) => [localStorage, sessionStorage].flatMap((s) => Object.keys(s).filter((k) => (s.getItem(k) ?? "").includes(id))), ID).catch(() => []))];
   o.consent = await p.evaluate(() => (window.dataLayer ?? []).map((x) => { try { return JSON.stringify(x); } catch { return ""; } }).filter((x) => /consent/i.test(x)).map((x) => x.slice(0, 300)).slice(0, 4)).catch(() => []);
   o.gcs = await p.evaluate(() => { const e = window.google_tag_data?.ics?.entries; return e ? JSON.stringify(Object.fromEntries(Object.entries(e).map(([k, v]) => [k, { default: v.default, update: v.update, implicit: v.implicit, region: v.region }]))).slice(0, 700) : null; }).catch(() => null);
