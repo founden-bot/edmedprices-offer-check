@@ -1,6 +1,6 @@
 {"country":"US","region":"Texas","org":"AS8075 Microsoft Corporation"}
-{"page":"www.healthymale.com/offer","accept":false,"status":200,"banner":[],"kept":[],"consent":[],"gcs":null,"asked":[]}
-{"page":"www.healthymale.com/offer","accept":true,"status":200,"banner":[],"kept":[],"consent":[],"gcs":null,"asked":[]}
-{"page":"www.healthymale.com/erectile-dysfunction","accept":false,"status":200,"banner":[],"kept":[],"consent":[],"gcs":null,"asked":[]}
-{"page":"www.healthymale.com/erectile-dysfunction","accept":true,"status":200,"banner":[],"kept":[],"consent":[],"gcs":null,"asked":[]}
+{"page":"www.healthymale.com/offer","accept":false,"status":200,"banner":[],"title":"Special Offer 20 Pills for $39 Tadalafil 2.5mg ED Medication","words":1202,"scripts":["www.healthymale.com"],"kept":[],"consent":[],"gcs":null,"asked":[]}
+{"page":"www.healthymale.com/offer","accept":true,"status":200,"banner":[],"title":"Special Offer 20 Pills for $39 Tadalafil 2.5mg ED Medication","words":1202,"scripts":["www.healthymale.com"],"kept":[],"consent":[],"gcs":null,"asked":[]}
+{"page":"www.healthymale.com/erectile-dysfunction","accept":false,"status":200,"banner":[],"title":"Buy Erectile Dysfunction Medication Online","words":731,"scripts":["www.healthymale.com"],"kept":[],"consent":[],"gcs":null,"asked":[]}
+{"page":"www.healthymale.com/erectile-dysfunction","accept":true,"status":200,"banner":[],"title":"Buy Erectile Dysfunction Medication Online","words":731,"scripts":["www.healthymale.com"],"kept":[],"consent":[],"gcs":null,"asked":[]}
 exit 0
