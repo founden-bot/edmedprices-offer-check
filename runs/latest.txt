@@ -1,71 +1,182 @@
-here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=" -> /go 200  We couldn’t open the offer from HealthRX | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: 
-FAIL here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=" /go answered 200 a page here
-here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=" -> /go 200  We couldn’t open the offer from HealthRX | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: 
-FAIL here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=" /go answered 200 a page here
-here /providers/healthrx: "/go/healthrx-awin?d=tadalafil-tablet&s=seller_quick&offer_state=VA&q=1" -> /go 200  We couldn’t open the offer from HealthRX | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: 
-FAIL here /providers/healthrx: "/go/healthrx-awin?d=tadalafil-tablet&s=seller_quick&offer_state=VA&q=1" /go answered 200 a page here
-here /prices/sildenafil: "/go/ro-everflow?d=sildenafil-tablet&s=medicine_sticky_bar&offer_state=" -> /go 200  We couldn’t open the offer from Ro | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(va
-FAIL here /prices/sildenafil: "/go/ro-everflow?d=sildenafil-tablet&s=medicine_sticky_bar&offer_state=" /go answered 200 a page here
-here /prices/sildenafil: "/go/ro-everflow?d=sildenafil-tablet&s=prices_quick&offer_state=VA&q=mb" -> /go 200  We couldn’t open the offer from Ro | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(va
-FAIL here /prices/sildenafil: "/go/ro-everflow?d=sildenafil-tablet&s=prices_quick&offer_state=VA&q=mb" /go answered 200 a page here
-here /prices/sildenafil: "/go/hims-ed-katalys?d=sildenafil-tablet&s=prices_quick&offer_state=VA&" -> /go 200  We couldn’t open the offer from Hims | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(
-FAIL here /prices/sildenafil: "/go/hims-ed-katalys?d=sildenafil-tablet&s=prices_quick&offer_state=VA&" /go answered 200 a page here
-here /prices/tadalafil: "/go/hims-ed-katalys?d=tadalafil-tablet&s=medicine_sticky_bar&offer_sta" -> /go 200  We couldn’t open the offer from Hims | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(
-FAIL here /prices/tadalafil: "/go/hims-ed-katalys?d=tadalafil-tablet&s=medicine_sticky_bar&offer_sta" /go answered 200 a page here
-here /prices/tadalafil: "/go/hims-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_state=VA&q" -> /go 200  We couldn’t open the offer from Hims | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(
-FAIL here /prices/tadalafil: "/go/hims-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_state=VA&q" /go answered 200 a page here
-here /prices/tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_stat" -> /go 200  We couldn’t open the offer from Wellorithm | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background
-FAIL here /prices/tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_stat" /go answered 200 a page here
-here /providers/healthymale: "/go/healthymale-cj?d=ed4-chew&s=seller_sticky_bar&offer_state=VA&q=bej" -> /go 200  We couldn’t open the offer from HealthyMale | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; backgroun
-FAIL here /providers/healthymale: "/go/healthymale-cj?d=ed4-chew&s=seller_sticky_bar&offer_state=VA&q=bej" /go answered 200 a page here
-here /providers/healthymale: "/go/healthymale-cj?d=ed4-chew&s=seller_quick&offer_state=VA&q=bejio3" -> /go 200  We couldn’t open the offer from HealthyMale | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; backgroun
-FAIL here /providers/healthymale: "/go/healthymale-cj?d=ed4-chew&s=seller_quick&offer_state=VA&q=bejio3" /go answered 200 a page here
-here /providers/healthymale: "/go/healthymale-cj?d=sildenafil&s=seller_quick&offer_state=VA&q=pb9u6e" -> /go 200  We couldn’t open the offer from HealthyMale | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; backgroun
-FAIL here /providers/healthymale: "/go/healthymale-cj?d=sildenafil&s=seller_quick&offer_state=VA&q=pb9u6e" /go answered 200 a page here
-here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=" -> /go 200  We couldn’t open the offer from Helimeds | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: 
-FAIL here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=" /go answered 200 a page here
-here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=" -> /go 200  We couldn’t open the offer from Helimeds | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: 
-FAIL here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=" /go answered 200 a page here
-here /providers/helimeds: "/go/helimeds-awin?d=tadalafil-tablet&s=seller_quick&offer_state=VA&q=1" -> /go 200  We couldn’t open the offer from Helimeds | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: 
-FAIL here /providers/helimeds: "/go/helimeds-awin?d=tadalafil-tablet&s=seller_quick&offer_state=VA&q=1" /go answered 200 a page here
-here /providers/sesame: "/go/ro-everflow?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=VA" -> /go 200  We couldn’t open the offer from Ro | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(va
-FAIL here /providers/sesame: "/go/ro-everflow?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=VA" /go answered 200 a page here
-here /providers/sesame: "/go/sesame-care-impact?s=seller_visit&offer_state=VA" -> /go 200  We couldn’t open the offer from Sesame | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hs
-FAIL here /providers/sesame: "/go/sesame-care-impact?s=seller_visit&offer_state=VA" /go answered 200 a page here
-here /providers/sesame: "/go/ro-everflow?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=mb" -> /go 200  We couldn’t open the offer from Ro | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(va
-FAIL here /providers/sesame: "/go/ro-everflow?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=mb" /go answered 200 a page here
-here /: "/go/ro-everflow?d=sildenafil-tablet&s=offer_browser&offer_state=VA&q=m" -> /go 200  We couldn’t open the offer from Ro | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(va
-FAIL here /: "/go/ro-everflow?d=sildenafil-tablet&s=offer_browser&offer_state=VA&q=m" /go answered 200 a page here
-here /: "/go/mydrhank-katalys?d=tadalafil-tablet&s=offer_browser&offer_state=VA" -> /go 200  We couldn’t open the offer from Hank (MyDrHank) | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; backg
-FAIL here /: "/go/mydrhank-katalys?d=tadalafil-tablet&s=offer_browser&offer_state=VA" /go answered 200 a page here
-here /providers/cost-plus-drugs: "/go/ro-everflow?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=VA" -> /go 200  We couldn’t open the offer from Ro | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(va
-FAIL here /providers/cost-plus-drugs: "/go/ro-everflow?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=VA" /go answered 200 a page here
-here /providers/cost-plus-drugs: "/go/ro-everflow?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=mb" -> /go 200  We couldn’t open the offer from Ro | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: hsl(va
-FAIL here /providers/cost-plus-drugs: "/go/ro-everflow?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=mb" /go answered 200 a page here
-here /providers/cost-plus-drugs: "/go/reboost-awin?d=sildenafil-pills&s=seller_quick&offer_state=VA&q=1n" -> /go 200  We couldn’t open the offer from Reboost | EDmedPrices.com * { box-sizing: border-box; } body { margin: 0; background: h
-FAIL here /providers/cost-plus-drugs: "/go/reboost-awin?d=sildenafil-pills&s=seller_quick&offer_state=VA&q=1n" /go answered 200 a page here
+here /: "/go/ro-everflow?d=sildenafil-tablet&s=offer_browser&offer_state=IL&q=m" -> /go 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+FAIL here /: "/go/ro-everflow?d=sildenafil-tablet&s=offer_browser&offer_state=IL&q=m": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /: "/go/hims-ed-katalys?d=sildenafil-tablet&s=offer_browser&offer_state=IL" -> /go 302 https://edmedprices.com/providers/hims?offer=cxci5u&offer_state=IL
+FAIL here /: "/go/hims-ed-katalys?d=sildenafil-tablet&s=offer_browser&offer_state=IL": /go answered 302 https://edmedprices.com/providers/hims?offer=cxci5u&offer_state=IL
+here /: "/go/reboost-awin?d=vardenafil-capsule&s=offer_browser&offer_state=IL&q" -> /go 302 https://edmedprices.com/providers/reboost?offer=amu2qn&offer_state=IL
+FAIL here /: "/go/reboost-awin?d=vardenafil-capsule&s=offer_browser&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/reboost?offer=amu2qn&offer_state=IL
+here /: "/go/affinity-direct?d=sildenafil-tablet&s=offer_browser&offer_state=IL" -> /go 302 https://edmedprices.com/providers/affinity-direct?offer=1m2ql7x&offer_state=IL
+FAIL here /: "/go/affinity-direct?d=sildenafil-tablet&s=offer_browser&offer_state=IL": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=1m2ql7x&offer_state=IL
+here /: "/go/helimeds-awin?d=sildenafil-tablet&s=offer_browser&offer_state=IL&q" -> /go 302 https://edmedprices.com/providers/helimeds?offer=181bzwx&offer_state=IL
+FAIL here /: "/go/helimeds-awin?d=sildenafil-tablet&s=offer_browser&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/helimeds?offer=181bzwx&offer_state=IL
+here /prices/tadalafil: "/go/affinity-direct?d=tadalafil-tablet&s=answer_fact&offer_state=IL&q=" -> /go 302 https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x&offer_state=IL
+FAIL here /prices/tadalafil: "/go/affinity-direct?d=tadalafil-tablet&s=answer_fact&offer_state=IL&q=": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x&offer_state=IL
+here /prices/tadalafil: "/go/sesame-care-impact?s=answer_fact&offer_state=IL" -> /go 302 https://edmedprices.com/providers/sesame?offer_state=IL
+FAIL here /prices/tadalafil: "/go/sesame-care-impact?s=answer_fact&offer_state=IL": /go answered 302 https://edmedprices.com/providers/sesame?offer_state=IL
+here /prices/tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=medicine_sticky_bar&off" -> /go 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+FAIL here /prices/tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=medicine_sticky_bar&off": /go answered 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+here /prices/tadalafil: "/go/sesame-care-impact?s=prices_visit&offer_state=IL" -> /go 302 https://edmedprices.com/providers/sesame?offer_state=IL
+FAIL here /prices/tadalafil: "/go/sesame-care-impact?s=prices_visit&offer_state=IL": /go answered 302 https://edmedprices.com/providers/sesame?offer_state=IL
+here /prices/tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_stat" -> /go 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+FAIL here /prices/tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_stat": /go answered 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+here /prices/sildenafil: "/go/affinity-direct?d=sildenafil-tablet&s=answer_fact&offer_state=IL&q" -> /go 302 https://edmedprices.com/providers/affinity-direct?offer=p8acc&offer_state=IL
+FAIL here /prices/sildenafil: "/go/affinity-direct?d=sildenafil-tablet&s=answer_fact&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=p8acc&offer_state=IL
+here /prices/sildenafil: "/go/sesame-care-impact?s=answer_fact&offer_state=IL" -> /go 302 https://edmedprices.com/providers/sesame?offer_state=IL
+FAIL here /prices/sildenafil: "/go/sesame-care-impact?s=answer_fact&offer_state=IL": /go answered 302 https://edmedprices.com/providers/sesame?offer_state=IL
+here /prices/sildenafil: "/go/ro-everflow?d=sildenafil-tablet&s=medicine_sticky_bar&offer_state=" -> /go 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+FAIL here /prices/sildenafil: "/go/ro-everflow?d=sildenafil-tablet&s=medicine_sticky_bar&offer_state=": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /prices/sildenafil: "/go/sesame-care-impact?s=prices_visit&offer_state=IL" -> /go 302 https://edmedprices.com/providers/sesame?offer_state=IL
+FAIL here /prices/sildenafil: "/go/sesame-care-impact?s=prices_visit&offer_state=IL": /go answered 302 https://edmedprices.com/providers/sesame?offer_state=IL
+here /prices/sildenafil: "/go/ro-everflow?d=sildenafil-tablet&s=prices_quick&offer_state=IL&q=mb" -> /go 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+FAIL here /prices/sildenafil: "/go/ro-everflow?d=sildenafil-tablet&s=prices_quick&offer_state=IL&q=mb": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /prices/cialis: "/go/ro-everflow?d=cialis-tablet&s=answer_fact&offer_state=IL&q=1fq2ccf" -> /go 302 https://edmedprices.com/providers/ro?offer=1fq2ccf&offer_state=IL
+FAIL here /prices/cialis: "/go/ro-everflow?d=cialis-tablet&s=answer_fact&offer_state=IL&q=1fq2ccf": /go answered 302 https://edmedprices.com/providers/ro?offer=1fq2ccf&offer_state=IL
+here /prices/cialis: "/go/affinity-direct?d=tadalafil-tablet&s=answer_fact&offer_state=IL&q=" -> /go 302 https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x&offer_state=IL
+FAIL here /prices/cialis: "/go/affinity-direct?d=tadalafil-tablet&s=answer_fact&offer_state=IL&q=": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x&offer_state=IL
+here /prices/cialis: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=medicine_sticky_bar&off" -> /go 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+FAIL here /prices/cialis: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=medicine_sticky_bar&off": /go answered 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+here /prices/cialis: "/go/sesame-care-impact?s=prices_visit&offer_state=IL" -> /go 302 https://edmedprices.com/providers/sesame?offer_state=IL
+FAIL here /prices/cialis: "/go/sesame-care-impact?s=prices_visit&offer_state=IL": /go answered 302 https://edmedprices.com/providers/sesame?offer_state=IL
+here /prices/cialis: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_stat" -> /go 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+FAIL here /prices/cialis: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_stat": /go answered 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+here /prices/viagra: "/go/ro-everflow?d=viagra-tablet&s=answer_fact&offer_state=IL&q=4pvoa4" -> /go 302 https://edmedprices.com/providers/ro?offer=4pvoa4&offer_state=IL
+FAIL here /prices/viagra: "/go/ro-everflow?d=viagra-tablet&s=answer_fact&offer_state=IL&q=4pvoa4": /go answered 302 https://edmedprices.com/providers/ro?offer=4pvoa4&offer_state=IL
+here /prices/viagra: "/go/affinity-direct?d=sildenafil-tablet&s=answer_fact&offer_state=IL&q" -> /go 302 https://edmedprices.com/providers/affinity-direct?offer=p8acc&offer_state=IL
+FAIL here /prices/viagra: "/go/affinity-direct?d=sildenafil-tablet&s=answer_fact&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=p8acc&offer_state=IL
+here /prices/viagra: "/go/ro-everflow?d=sildenafil-tablet&s=medicine_sticky_bar&offer_state=" -> /go 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+FAIL here /prices/viagra: "/go/ro-everflow?d=sildenafil-tablet&s=medicine_sticky_bar&offer_state=": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /prices/viagra: "/go/sesame-care-impact?s=prices_visit&offer_state=IL" -> /go 302 https://edmedprices.com/providers/sesame?offer_state=IL
+FAIL here /prices/viagra: "/go/sesame-care-impact?s=prices_visit&offer_state=IL": /go answered 302 https://edmedprices.com/providers/sesame?offer_state=IL
+here /prices/viagra: "/go/ro-everflow?d=sildenafil-tablet&s=prices_quick&offer_state=IL&q=mb" -> /go 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+FAIL here /prices/viagra: "/go/ro-everflow?d=sildenafil-tablet&s=prices_quick&offer_state=IL&q=mb": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /prices/deals: "/go/reboost-awin?d=vardenafil-capsule&s=promo_codes_quick&offer_state=" -> /go 302 https://edmedprices.com/providers/reboost?offer=amu2qn&offer_state=IL
+FAIL here /prices/deals: "/go/reboost-awin?d=vardenafil-capsule&s=promo_codes_quick&offer_state=": /go answered 302 https://edmedprices.com/providers/reboost?offer=amu2qn&offer_state=IL
+here /prices/deals: "/go/healthymale-cj?d=sildenafil&s=promo_codes_quick&offer_state=IL&q=p" -> /go 302 https://edmedprices.com/providers/healthymale?offer=pb9u6e&offer_state=IL
+FAIL here /prices/deals: "/go/healthymale-cj?d=sildenafil&s=promo_codes_quick&offer_state=IL&q=p": /go answered 302 https://edmedprices.com/providers/healthymale?offer=pb9u6e&offer_state=IL
+here /prices/deals: "/go/tides-health-direct?d=combination&s=promo_codes_quick&offer_state=" -> /go 302 https://edmedprices.com/providers/tides-health?offer=1xgbbex&offer_state=IL
+FAIL here /prices/deals: "/go/tides-health-direct?d=combination&s=promo_codes_quick&offer_state=": /go answered 302 https://edmedprices.com/providers/tides-health?offer=1xgbbex&offer_state=IL
+here /prices/deals: "/go/reboost-awin?d=vardenafil-capsule&s=deals_sticky_bar&offer_state=I" -> /go 302 https://edmedprices.com/providers/reboost?offer=amu2qn&offer_state=IL
+FAIL here /prices/deals: "/go/reboost-awin?d=vardenafil-capsule&s=deals_sticky_bar&offer_state=I": /go answered 302 https://edmedprices.com/providers/reboost?offer=amu2qn&offer_state=IL
+here /prices/deals: "/go/healthymale-cj?d=sildenafil&s=promo_table&offer_state=IL&q=pb9u6e" -> /go 302 https://edmedprices.com/providers/healthymale?offer=pb9u6e&offer_state=IL
+FAIL here /prices/deals: "/go/healthymale-cj?d=sildenafil&s=promo_table&offer_state=IL&q=pb9u6e": /go answered 302 https://edmedprices.com/providers/healthymale?offer=pb9u6e&offer_state=IL
+here /providers/bluechew: "/go/affinity-direct?d=sildenafil-tablet&s=answer_fact&offer_state=IL&q" -> /go 302 https://edmedprices.com/providers/affinity-direct?offer=p8acc&offer_state=IL
+FAIL here /providers/bluechew: "/go/affinity-direct?d=sildenafil-tablet&s=answer_fact&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=p8acc&offer_state=IL
+here /providers/bluechew: "/go/affinity-direct?d=tadalafil-tablet&s=answer_fact&offer_state=IL&q=" -> /go 302 https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x&offer_state=IL
+FAIL here /providers/bluechew: "/go/affinity-direct?d=tadalafil-tablet&s=answer_fact&offer_state=IL&q=": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x&offer_state=IL
+here /providers/bluechew: "/go/reboost-awin?d=vardenafil-capsule&s=answer_fact&offer_state=IL&q=a" -> /go 302 https://edmedprices.com/providers/reboost?offer=amu2qn&offer_state=IL
+FAIL here /providers/bluechew: "/go/reboost-awin?d=vardenafil-capsule&s=answer_fact&offer_state=IL&q=a": /go answered 302 https://edmedprices.com/providers/reboost?offer=amu2qn&offer_state=IL
+here /providers/bluechew: "/go/hims-ed-katalys?d=sildenafil&s=seller_quick&offer_state=IL&q=aj1mo" -> /go 302 https://edmedprices.com/providers/hims?offer=aj1mo6&offer_state=IL
+FAIL here /providers/bluechew: "/go/hims-ed-katalys?d=sildenafil&s=seller_quick&offer_state=IL&q=aj1mo": /go answered 302 https://edmedprices.com/providers/hims?offer=aj1mo6&offer_state=IL
+here /providers/bluechew: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_quick&offer_state=IL&q=" -> /go 302 https://edmedprices.com/providers/helimeds?offer=16gcb7e&offer_state=IL
+FAIL here /providers/bluechew: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_quick&offer_state=IL&q=": /go answered 302 https://edmedprices.com/providers/helimeds?offer=16gcb7e&offer_state=IL
+here /providers/hims: "/go/hims-ed-katalys?d=combination&s=seller_quick&offer_state=IL&q=20lr" -> /go 302 https://edmedprices.com/providers/hims?offer=20lrjh&offer_state=IL
+FAIL here /providers/hims: "/go/hims-ed-katalys?d=combination&s=seller_quick&offer_state=IL&q=20lr": /go answered 302 https://edmedprices.com/providers/hims?offer=20lrjh&offer_state=IL
+here /providers/hims: "/go/hims-ed-katalys?d=tadalafil-tablet&s=seller_quick&offer_state=IL&q" -> /go 302 https://edmedprices.com/providers/hims?offer=1lyz1b9&offer_state=IL
+FAIL here /providers/hims: "/go/hims-ed-katalys?d=tadalafil-tablet&s=seller_quick&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/hims?offer=1lyz1b9&offer_state=IL
+here /providers/hims: "/go/hims-ed-katalys?d=combination&s=seller_sticky_bar&offer_state=IL&q" -> /go 302 https://edmedprices.com/providers/hims?offer=20lrjh&offer_state=IL
+FAIL here /providers/hims: "/go/hims-ed-katalys?d=combination&s=seller_sticky_bar&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/hims?offer=20lrjh&offer_state=IL
+here /providers/hims: "/go/hims-ed-katalys?d=sildenafil-tablet&s=seller_table&offer_state=IL&" -> /go 302 https://edmedprices.com/providers/hims?offer=cxci5u&offer_state=IL
+FAIL here /providers/hims: "/go/hims-ed-katalys?d=sildenafil-tablet&s=seller_table&offer_state=IL&": /go answered 302 https://edmedprices.com/providers/hims?offer=cxci5u&offer_state=IL
+here /providers/hims: "/go/hims-ed-katalys?d=tadalafil-tablet&s=seller_table&offer_state=IL&q" -> /go 302 https://edmedprices.com/providers/hims?offer=1lyz1b9&offer_state=IL
+FAIL here /providers/hims: "/go/hims-ed-katalys?d=tadalafil-tablet&s=seller_table&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/hims?offer=1lyz1b9&offer_state=IL
+here /providers/ro: "/go/ro-everflow?d=sildenafil-tablet&s=seller_quick&offer_state=IL&q=mb" -> /go 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+FAIL here /providers/ro: "/go/ro-everflow?d=sildenafil-tablet&s=seller_quick&offer_state=IL&q=mb": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /providers/ro: "/go/ro-everflow?d=combination&s=seller_quick&offer_state=IL&q=wcvpyk" -> /go 302 https://edmedprices.com/providers/ro?offer=wcvpyk&offer_state=IL
+FAIL here /providers/ro: "/go/ro-everflow?d=combination&s=seller_quick&offer_state=IL&q=wcvpyk": /go answered 302 https://edmedprices.com/providers/ro?offer=wcvpyk&offer_state=IL
+here /providers/ro: "/go/ro-everflow?d=tadalafil&s=seller_quick&offer_state=IL&q=gt8ij2" -> /go 302 https://edmedprices.com/providers/ro?offer=gt8ij2&offer_state=IL
+FAIL here /providers/ro: "/go/ro-everflow?d=tadalafil&s=seller_quick&offer_state=IL&q=gt8ij2": /go answered 302 https://edmedprices.com/providers/ro?offer=gt8ij2&offer_state=IL
+here /providers/ro: "/go/ro-everflow?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=IL" -> /go 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+FAIL here /providers/ro: "/go/ro-everflow?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=IL": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /providers/ro: "/go/ro-everflow?d=sildenafil-tablet&s=seller_table&offer_state=IL&q=mb" -> /go 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+FAIL here /providers/ro: "/go/ro-everflow?d=sildenafil-tablet&s=seller_table&offer_state=IL&q=mb": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /prices/hsa-fsa: "/go/ro-everflow?d=sildenafil-tablet&s=hsa_sticky_bar&offer_state=IL&q=" -> /go 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+FAIL here /prices/hsa-fsa: "/go/ro-everflow?d=sildenafil-tablet&s=hsa_sticky_bar&offer_state=IL&q=": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /prices/hsa-fsa: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=hsa_quick&offer_state=I" -> /go 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+FAIL here /prices/hsa-fsa: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=hsa_quick&offer_state=I": /go answered 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+here /prices/hsa-fsa: "/go/ro-everflow?d=sildenafil-tablet&s=hsa_quick&offer_state=IL&q=mbknk" -> /go 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+FAIL here /prices/hsa-fsa: "/go/ro-everflow?d=sildenafil-tablet&s=hsa_quick&offer_state=IL&q=mbknk": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /prices/hsa-fsa: "/go/tides-health-direct?d=combination&s=hsa_quick&offer_state=IL&q=1xg" -> /go 302 https://edmedprices.com/providers/tides-health?offer=1xgbbex&offer_state=IL
+FAIL here /prices/hsa-fsa: "/go/tides-health-direct?d=combination&s=hsa_quick&offer_state=IL&q=1xg": /go answered 302 https://edmedprices.com/providers/tides-health?offer=1xgbbex&offer_state=IL
+here /prices/hsa-fsa: "/go/drhouse-awin?s=hsa_quick_visit&offer_state=IL" -> /go 302 https://edmedprices.com/providers/drhouse?offer_state=IL
+FAIL here /prices/hsa-fsa: "/go/drhouse-awin?s=hsa_quick_visit&offer_state=IL": /go answered 302 https://edmedprices.com/providers/drhouse?offer_state=IL
+here /compare/sildenafil-vs-tadalafil: "/go/affinity-direct?d=sildenafil-tablet&s=answer_fact&offer_state=IL&q" -> /go 302 https://edmedprices.com/providers/affinity-direct?offer=p8acc&offer_state=IL
+FAIL here /compare/sildenafil-vs-tadalafil: "/go/affinity-direct?d=sildenafil-tablet&s=answer_fact&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=p8acc&offer_state=IL
+here /compare/sildenafil-vs-tadalafil: "/go/affinity-direct?d=tadalafil-tablet&s=answer_fact&offer_state=IL&q=" -> /go 302 https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x&offer_state=IL
+FAIL here /compare/sildenafil-vs-tadalafil: "/go/affinity-direct?d=tadalafil-tablet&s=answer_fact&offer_state=IL&q=": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x&offer_state=IL
+here /compare/sildenafil-vs-tadalafil: "/go/ro-everflow?d=sildenafil-tablet&s=compare_quick&offer_state=IL&q=m" -> /go 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+FAIL here /compare/sildenafil-vs-tadalafil: "/go/ro-everflow?d=sildenafil-tablet&s=compare_quick&offer_state=IL&q=m": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /compare/sildenafil-vs-tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=compare_quick&offer_sta" -> /go 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+FAIL here /compare/sildenafil-vs-tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=compare_quick&offer_sta": /go answered 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+here /compare/sildenafil-vs-tadalafil: "/go/lemonaid-katalys?d=sildenafil-tablet&s=compare_quick&offer_state=I" -> /go 302 https://edmedprices.com/providers/lemonaid?offer=f5rw0a&offer_state=IL
+FAIL here /compare/sildenafil-vs-tadalafil: "/go/lemonaid-katalys?d=sildenafil-tablet&s=compare_quick&offer_state=I": /go answered 302 https://edmedprices.com/providers/lemonaid?offer=f5rw0a&offer_state=IL
+here /providers: "/go/affinity-direct?d=sildenafil-tablet&s=answer_fact&offer_state=IL&q" -> /go 302 https://edmedprices.com/providers/affinity-direct?offer=p8acc&offer_state=IL
+FAIL here /providers: "/go/affinity-direct?d=sildenafil-tablet&s=answer_fact&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=p8acc&offer_state=IL
+here /providers: "/go/affinity-direct?d=tadalafil-tablet&s=answer_fact&offer_state=IL&q=" -> /go 302 https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x&offer_state=IL
+FAIL here /providers: "/go/affinity-direct?d=tadalafil-tablet&s=answer_fact&offer_state=IL&q=": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x&offer_state=IL
+here /providers: "/go/affinity-direct?d=tadalafil-tablet&s=answer_fact&offer_state=IL&q=" -> /go 302 https://edmedprices.com/providers/affinity-direct?offer=ld29lg&offer_state=IL
+FAIL here /providers: "/go/affinity-direct?d=tadalafil-tablet&s=answer_fact&offer_state=IL&q=": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=ld29lg&offer_state=IL
+here /providers: "/go/sesame-care-impact?s=answer_fact&offer_state=IL" -> /go 302 https://edmedprices.com/providers/sesame?offer_state=IL
+FAIL here /providers: "/go/sesame-care-impact?s=answer_fact&offer_state=IL": /go answered 302 https://edmedprices.com/providers/sesame?offer_state=IL
+here /providers: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=seller_quick&offer_stat" -> /go 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+FAIL here /providers: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=seller_quick&offer_stat": /go answered 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
 
-23 FAILED:
-here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=" /go answered 200 a page here
-here /providers/healthrx: "/go/healthrx-awin?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=" /go answered 200 a page here
-here /providers/healthrx: "/go/healthrx-awin?d=tadalafil-tablet&s=seller_quick&offer_state=VA&q=1" /go answered 200 a page here
-here /prices/sildenafil: "/go/ro-everflow?d=sildenafil-tablet&s=medicine_sticky_bar&offer_state=" /go answered 200 a page here
-here /prices/sildenafil: "/go/ro-everflow?d=sildenafil-tablet&s=prices_quick&offer_state=VA&q=mb" /go answered 200 a page here
-here /prices/sildenafil: "/go/hims-ed-katalys?d=sildenafil-tablet&s=prices_quick&offer_state=VA&" /go answered 200 a page here
-here /prices/tadalafil: "/go/hims-ed-katalys?d=tadalafil-tablet&s=medicine_sticky_bar&offer_sta" /go answered 200 a page here
-here /prices/tadalafil: "/go/hims-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_state=VA&q" /go answered 200 a page here
-here /prices/tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_stat" /go answered 200 a page here
-here /providers/healthymale: "/go/healthymale-cj?d=ed4-chew&s=seller_sticky_bar&offer_state=VA&q=bej" /go answered 200 a page here
-here /providers/healthymale: "/go/healthymale-cj?d=ed4-chew&s=seller_quick&offer_state=VA&q=bejio3" /go answered 200 a page here
-here /providers/healthymale: "/go/healthymale-cj?d=sildenafil&s=seller_quick&offer_state=VA&q=pb9u6e" /go answered 200 a page here
-here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=" /go answered 200 a page here
-here /providers/helimeds: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=" /go answered 200 a page here
-here /providers/helimeds: "/go/helimeds-awin?d=tadalafil-tablet&s=seller_quick&offer_state=VA&q=1" /go answered 200 a page here
-here /providers/sesame: "/go/ro-everflow?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=VA" /go answered 200 a page here
-here /providers/sesame: "/go/sesame-care-impact?s=seller_visit&offer_state=VA" /go answered 200 a page here
-here /providers/sesame: "/go/ro-everflow?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=mb" /go answered 200 a page here
-here /: "/go/ro-everflow?d=sildenafil-tablet&s=offer_browser&offer_state=VA&q=m" /go answered 200 a page here
-here /: "/go/mydrhank-katalys?d=tadalafil-tablet&s=offer_browser&offer_state=VA" /go answered 200 a page here
-here /providers/cost-plus-drugs: "/go/ro-everflow?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=VA" /go answered 200 a page here
-here /providers/cost-plus-drugs: "/go/ro-everflow?d=sildenafil-tablet&s=seller_quick&offer_state=VA&q=mb" /go answered 200 a page here
-here /providers/cost-plus-drugs: "/go/reboost-awin?d=sildenafil-pills&s=seller_quick&offer_state=VA&q=1n" /go answered 200 a page here
+60 FAILED:
+here /: "/go/ro-everflow?d=sildenafil-tablet&s=offer_browser&offer_state=IL&q=m": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /: "/go/hims-ed-katalys?d=sildenafil-tablet&s=offer_browser&offer_state=IL": /go answered 302 https://edmedprices.com/providers/hims?offer=cxci5u&offer_state=IL
+here /: "/go/reboost-awin?d=vardenafil-capsule&s=offer_browser&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/reboost?offer=amu2qn&offer_state=IL
+here /: "/go/affinity-direct?d=sildenafil-tablet&s=offer_browser&offer_state=IL": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=1m2ql7x&offer_state=IL
+here /: "/go/helimeds-awin?d=sildenafil-tablet&s=offer_browser&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/helimeds?offer=181bzwx&offer_state=IL
+here /prices/tadalafil: "/go/affinity-direct?d=tadalafil-tablet&s=answer_fact&offer_state=IL&q=": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x&offer_state=IL
+here /prices/tadalafil: "/go/sesame-care-impact?s=answer_fact&offer_state=IL": /go answered 302 https://edmedprices.com/providers/sesame?offer_state=IL
+here /prices/tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=medicine_sticky_bar&off": /go answered 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+here /prices/tadalafil: "/go/sesame-care-impact?s=prices_visit&offer_state=IL": /go answered 302 https://edmedprices.com/providers/sesame?offer_state=IL
+here /prices/tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_stat": /go answered 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+here /prices/sildenafil: "/go/affinity-direct?d=sildenafil-tablet&s=answer_fact&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=p8acc&offer_state=IL
+here /prices/sildenafil: "/go/sesame-care-impact?s=answer_fact&offer_state=IL": /go answered 302 https://edmedprices.com/providers/sesame?offer_state=IL
+here /prices/sildenafil: "/go/ro-everflow?d=sildenafil-tablet&s=medicine_sticky_bar&offer_state=": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /prices/sildenafil: "/go/sesame-care-impact?s=prices_visit&offer_state=IL": /go answered 302 https://edmedprices.com/providers/sesame?offer_state=IL
+here /prices/sildenafil: "/go/ro-everflow?d=sildenafil-tablet&s=prices_quick&offer_state=IL&q=mb": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /prices/cialis: "/go/ro-everflow?d=cialis-tablet&s=answer_fact&offer_state=IL&q=1fq2ccf": /go answered 302 https://edmedprices.com/providers/ro?offer=1fq2ccf&offer_state=IL
+here /prices/cialis: "/go/affinity-direct?d=tadalafil-tablet&s=answer_fact&offer_state=IL&q=": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x&offer_state=IL
+here /prices/cialis: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=medicine_sticky_bar&off": /go answered 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+here /prices/cialis: "/go/sesame-care-impact?s=prices_visit&offer_state=IL": /go answered 302 https://edmedprices.com/providers/sesame?offer_state=IL
+here /prices/cialis: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=prices_quick&offer_stat": /go answered 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+here /prices/viagra: "/go/ro-everflow?d=viagra-tablet&s=answer_fact&offer_state=IL&q=4pvoa4": /go answered 302 https://edmedprices.com/providers/ro?offer=4pvoa4&offer_state=IL
+here /prices/viagra: "/go/affinity-direct?d=sildenafil-tablet&s=answer_fact&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=p8acc&offer_state=IL
+here /prices/viagra: "/go/ro-everflow?d=sildenafil-tablet&s=medicine_sticky_bar&offer_state=": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /prices/viagra: "/go/sesame-care-impact?s=prices_visit&offer_state=IL": /go answered 302 https://edmedprices.com/providers/sesame?offer_state=IL
+here /prices/viagra: "/go/ro-everflow?d=sildenafil-tablet&s=prices_quick&offer_state=IL&q=mb": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /prices/deals: "/go/reboost-awin?d=vardenafil-capsule&s=promo_codes_quick&offer_state=": /go answered 302 https://edmedprices.com/providers/reboost?offer=amu2qn&offer_state=IL
+here /prices/deals: "/go/healthymale-cj?d=sildenafil&s=promo_codes_quick&offer_state=IL&q=p": /go answered 302 https://edmedprices.com/providers/healthymale?offer=pb9u6e&offer_state=IL
+here /prices/deals: "/go/tides-health-direct?d=combination&s=promo_codes_quick&offer_state=": /go answered 302 https://edmedprices.com/providers/tides-health?offer=1xgbbex&offer_state=IL
+here /prices/deals: "/go/reboost-awin?d=vardenafil-capsule&s=deals_sticky_bar&offer_state=I": /go answered 302 https://edmedprices.com/providers/reboost?offer=amu2qn&offer_state=IL
+here /prices/deals: "/go/healthymale-cj?d=sildenafil&s=promo_table&offer_state=IL&q=pb9u6e": /go answered 302 https://edmedprices.com/providers/healthymale?offer=pb9u6e&offer_state=IL
+here /providers/bluechew: "/go/affinity-direct?d=sildenafil-tablet&s=answer_fact&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=p8acc&offer_state=IL
+here /providers/bluechew: "/go/affinity-direct?d=tadalafil-tablet&s=answer_fact&offer_state=IL&q=": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x&offer_state=IL
+here /providers/bluechew: "/go/reboost-awin?d=vardenafil-capsule&s=answer_fact&offer_state=IL&q=a": /go answered 302 https://edmedprices.com/providers/reboost?offer=amu2qn&offer_state=IL
+here /providers/bluechew: "/go/hims-ed-katalys?d=sildenafil&s=seller_quick&offer_state=IL&q=aj1mo": /go answered 302 https://edmedprices.com/providers/hims?offer=aj1mo6&offer_state=IL
+here /providers/bluechew: "/go/helimeds-awin?d=sildenafil-tablet&s=seller_quick&offer_state=IL&q=": /go answered 302 https://edmedprices.com/providers/helimeds?offer=16gcb7e&offer_state=IL
+here /providers/hims: "/go/hims-ed-katalys?d=combination&s=seller_quick&offer_state=IL&q=20lr": /go answered 302 https://edmedprices.com/providers/hims?offer=20lrjh&offer_state=IL
+here /providers/hims: "/go/hims-ed-katalys?d=tadalafil-tablet&s=seller_quick&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/hims?offer=1lyz1b9&offer_state=IL
+here /providers/hims: "/go/hims-ed-katalys?d=combination&s=seller_sticky_bar&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/hims?offer=20lrjh&offer_state=IL
+here /providers/hims: "/go/hims-ed-katalys?d=sildenafil-tablet&s=seller_table&offer_state=IL&": /go answered 302 https://edmedprices.com/providers/hims?offer=cxci5u&offer_state=IL
+here /providers/hims: "/go/hims-ed-katalys?d=tadalafil-tablet&s=seller_table&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/hims?offer=1lyz1b9&offer_state=IL
+here /providers/ro: "/go/ro-everflow?d=sildenafil-tablet&s=seller_quick&offer_state=IL&q=mb": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /providers/ro: "/go/ro-everflow?d=combination&s=seller_quick&offer_state=IL&q=wcvpyk": /go answered 302 https://edmedprices.com/providers/ro?offer=wcvpyk&offer_state=IL
+here /providers/ro: "/go/ro-everflow?d=tadalafil&s=seller_quick&offer_state=IL&q=gt8ij2": /go answered 302 https://edmedprices.com/providers/ro?offer=gt8ij2&offer_state=IL
+here /providers/ro: "/go/ro-everflow?d=sildenafil-tablet&s=seller_sticky_bar&offer_state=IL": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /providers/ro: "/go/ro-everflow?d=sildenafil-tablet&s=seller_table&offer_state=IL&q=mb": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /prices/hsa-fsa: "/go/ro-everflow?d=sildenafil-tablet&s=hsa_sticky_bar&offer_state=IL&q=": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /prices/hsa-fsa: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=hsa_quick&offer_state=I": /go answered 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+here /prices/hsa-fsa: "/go/ro-everflow?d=sildenafil-tablet&s=hsa_quick&offer_state=IL&q=mbknk": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /prices/hsa-fsa: "/go/tides-health-direct?d=combination&s=hsa_quick&offer_state=IL&q=1xg": /go answered 302 https://edmedprices.com/providers/tides-health?offer=1xgbbex&offer_state=IL
+here /prices/hsa-fsa: "/go/drhouse-awin?s=hsa_quick_visit&offer_state=IL": /go answered 302 https://edmedprices.com/providers/drhouse?offer_state=IL
+here /compare/sildenafil-vs-tadalafil: "/go/affinity-direct?d=sildenafil-tablet&s=answer_fact&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=p8acc&offer_state=IL
+here /compare/sildenafil-vs-tadalafil: "/go/affinity-direct?d=tadalafil-tablet&s=answer_fact&offer_state=IL&q=": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x&offer_state=IL
+here /compare/sildenafil-vs-tadalafil: "/go/ro-everflow?d=sildenafil-tablet&s=compare_quick&offer_state=IL&q=m": /go answered 302 https://edmedprices.com/providers/ro?offer=mbknkq&offer_state=IL
+here /compare/sildenafil-vs-tadalafil: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=compare_quick&offer_sta": /go answered 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
+here /compare/sildenafil-vs-tadalafil: "/go/lemonaid-katalys?d=sildenafil-tablet&s=compare_quick&offer_state=I": /go answered 302 https://edmedprices.com/providers/lemonaid?offer=f5rw0a&offer_state=IL
+here /providers: "/go/affinity-direct?d=sildenafil-tablet&s=answer_fact&offer_state=IL&q": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=p8acc&offer_state=IL
+here /providers: "/go/affinity-direct?d=tadalafil-tablet&s=answer_fact&offer_state=IL&q=": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x&offer_state=IL
+here /providers: "/go/affinity-direct?d=tadalafil-tablet&s=answer_fact&offer_state=IL&q=": /go answered 302 https://edmedprices.com/providers/affinity-direct?offer=ld29lg&offer_state=IL
+here /providers: "/go/sesame-care-impact?s=answer_fact&offer_state=IL": /go answered 302 https://edmedprices.com/providers/sesame?offer_state=IL
+here /providers: "/go/wellorithm-ed-katalys?d=tadalafil-tablet&s=seller_quick&offer_stat": /go answered 302 https://edmedprices.com/providers/wellorithm?offer=10g2ojt&offer_state=IL
